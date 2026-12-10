@@ -50,6 +50,12 @@
         },
         "yanpai": {
             "description": "我要验牌"
+        },
+        "hey": {
+            "description": "高松灯企鹅 hey?"
+        },
+        "feibi": {
+            "description": "菲比啾比"
         }
     }
 }

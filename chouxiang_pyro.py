@@ -10,7 +10,7 @@ from pagermaid.listener import listener
 from pagermaid.services import bot
 from pagermaid.services import client
 
-VERSION = "2.03"
+VERSION = "2.04"
 REPO_RAW_URL = "https://raw.githubusercontent.com/sahuidhsu/PM_chouxiang/main"
 REPO_NAME = "sahuidhsu/PM_chouxiang"
 LOCAL_DIR = "data/cx_audios"
@@ -97,7 +97,7 @@ async def cx(message: Message):
                     return
                 else:
                     await message.edit(f"检测到新版本!\n版本号：**{latest_version}**，正在更新...")
-                file = client.get(f"{REPO_RAW_URL}/chouxiang_pyro.py")
+                file = await client.get(f"{REPO_RAW_URL}/chouxiang_pyro.py")
                 with open("plugins/chouxiang_pyro.py", "w") as f:
                     f.write(file.text)
                 try:

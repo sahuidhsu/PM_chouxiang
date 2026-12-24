@@ -6,7 +6,7 @@ from pagermaid import log, bot
 from pagermaid.listener import listener
 from pagermaid.utils import alias_command
 from requests import get
-version = "2.04"
+version = "2.05"
 REPO_RAW_URL = "https://raw.githubusercontent.com/sahuidhsu/PM_chouxiang/main"
 REPO_NAME = "sahuidhsu/PM_chouxiang"
 LOCAL_DIR = "data/cx_audios"

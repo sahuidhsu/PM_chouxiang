@@ -1,3 +1,6 @@
+## 2.05
+新增特斯拉车机语音: fsd / ap / hand / fcw / ped
+
 ## 2.04
 修复 Pyro 版 cx update 下载新脚本时漏 await 导致更新失败
 

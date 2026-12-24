@@ -56,6 +56,21 @@
         },
         "feibi": {
             "description": "菲比啾比"
+        },
+        "fsd": {
+            "description": "特斯拉 FSD"
+        },
+        "ap": {
+            "description": "特斯拉 Autopilot"
+        },
+        "hand": {
+            "description": "请手握方向盘"
+        },
+        "fcw": {
+            "description": "前向碰撞预警"
+        },
+        "ped": {
+            "description": "行人警示音"
         }
     }
 }
